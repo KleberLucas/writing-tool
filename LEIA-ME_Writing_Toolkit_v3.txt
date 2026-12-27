@@ -1,0 +1,29 @@
+WRITING TOOLKIT — VERSÃO 3 (MISSÕES DE WRITING)
+
+ABRIR
+1. Extraia o arquivo Writing_Toolkit_v3.html do ZIP.
+2. Clique duas vezes no HTML e abra no Chrome, Edge ou Firefox.
+3. Clique em Meu Writing > Gerador de desafios de Writing.
+
+MISSÕES
+- 300 propostas originais: 50 A2, 100 B1, 100 B2 e 50 C1.
+- 10 grupos de assuntos: cotidiano, estudos, trabalho, tecnologia, saúde, relações,
+  lazer, viagens, sociedade e reflexões.
+- Selecione nível, assunto e meta de palavras; clique em Sortear desafio.
+- Cada desafio inclui um tema e estruturas gramaticais obrigatórias.
+- A contagem de palavras e a detecção de estruturas funcionam no navegador.
+- A detecção é aproximada e não substitui correção gramatical por professor/IA.
+- Em caso de estrutura válida não reconhecida, use Confirmar uso e revise depois.
+- O sorteio não repete propostas já sorteadas dentro do conjunto selecionado.
+- Ao esgotar um filtro, você pode reiniciar seu ciclo sem apagar os textos.
+- Acesse o Histórico para retomar missões e redações anteriores.
+
+PROGRESSO E MIGRAÇÃO DA V2
+- Seus textos, histórico, metas, favoritas e revisões são salvos no navegador.
+- Como o HTML da versão 3 tem outro nome/caminho, alguns navegadores podem
+  armazenar seus dados separadamente dos da versão 2.
+- Para preservar o progresso: abra a V2 > Preferências > Exportar backup JSON.
+  Depois, na V3 > Preferências > Importar backup e selecione esse JSON.
+- Exporte backups regularmente para não depender de um único navegador.
+
+O arquivo é independente, sem instalação e sem necessidade de internet.
